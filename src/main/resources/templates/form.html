@@ -1,0 +1,16 @@
+<!-- form.html -->
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>이름 입력 폼</title>
+</head>
+<body>
+<h1>이름을 입력하세요</h1>
+<form th:action="@{/submit}" method="post">
+    <label for="name">이름:</label>
+    <input type="text" id="name" name="name" required>
+    <button type="submit">제출</button>
+</form>
+</body>
+</html>
